@@ -1,0 +1,9 @@
+{
+  "appId": "com.myplanner.hogwarts",
+  "appName": "Hogwarts Planner",
+  "webDir": "www",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "auto",
+    "backgroundColor": "#210c0e"
+  }
+}
